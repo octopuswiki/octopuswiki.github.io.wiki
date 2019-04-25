@@ -1,2 +1,2 @@
 **Quick Search**
-* [Welcome](GitHub.com/12312313213123212)
+* [Welcome](https://github.com/octopuswiki/octopuswiki.github.io/wiki/Welcome)
